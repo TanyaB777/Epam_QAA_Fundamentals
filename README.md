@@ -1,1 +1,1 @@
-# Epam_QAA_Fundamentals
+# AI API Test Assistant for VS Code
